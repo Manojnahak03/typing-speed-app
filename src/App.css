@@ -1,0 +1,176 @@
+/* ===== Global Styling ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  color: #ffffff;
+  font-family: "Poppins", Arial, sans-serif;
+  padding: 20px;
+}
+
+/* ===== Container ===== */
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.45);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-2px);
+  background: #242424;
+}
+
+/* ===== Headings ===== */
+h1 {
+  font-size: clamp(20px, 5vw, 32px); /* dynamic text scaling */
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* ===== Timer ===== */
+.timer {
+  font-size: clamp(18px, 4vw, 24px);
+  text-align: center;
+  color: #ffcc00;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* ===== Test Box ===== */
+.box {
+  background: #292929;
+  padding: 20px;
+  border-radius: 14px;
+  transition: background 0.3s ease;
+}
+
+.box:hover {
+  background: #303030;
+}
+
+/* ===== Highlighted Quote ===== */
+.quote {
+  text-align: left;
+  font-size: clamp(16px, 4vw, 20px);
+  line-height: 1.5;
+  margin-bottom: 12px;
+  word-wrap: break-word;
+}
+
+/* Dynamic Colors */
+.correct {
+  color: #4caf50; /* Green */
+  font-weight: bold;
+}
+.incorrect {
+  color: #ff4b4b; /* Red */
+  font-weight: bold;
+}
+
+/* ===== Typing Input ===== */
+.input {
+  width: 100%;
+  height: 140px;
+  padding: 12px;
+  background: #111;
+  color: #fff;
+  font-size: clamp(15px, 4vw, 18px);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  outline: none;
+  resize: none;
+  transition: border 0.3s ease, background 0.3s ease;
+}
+
+.input:focus {
+  border: 2px solid #ffcc00;
+  background: #181818;
+}
+
+/* ===== Result Box ===== */
+.result {
+  margin-top: 20px;
+  background: #181818;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: clamp(14px, 4vw, 18px);
+}
+
+/* ===== Buttons ===== */
+button {
+  background: #ffcc00;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+  font-size: clamp(16px, 4vw, 20px);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #e6b800;
+  transform: scale(1.02);
+}
+
+/* ===== History Section ===== */
+.history {
+  margin-top: 25px;
+  background: #222;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.history h3 {
+  font-size: clamp(18px, 5vw, 24px);
+  margin-bottom: 10px;
+}
+
+.history ul {
+  list-style: none;
+}
+
+.history li {
+  background: #111;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: clamp(14px, 4vw, 18px);
+}
+
+/* ===== MOBILE DESIGN ===== */
+@media (max-width: 480px) {
+  .container {
+    padding: 15px;
+  }
+
+  .input {
+    height: 120px;
+  }
+
+  button {
+    padding: 12px;
+  }
+
+  .quote {
+    max-height: 150px;
+    overflow-y: auto;
+  }
+}
+
+/* ===== TABLET DESIGN ===== */
+@media (max-width: 768px) {
+  .container {
+    padding: 18px;
+  }
+}
